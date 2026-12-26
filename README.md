@@ -1,12 +1,14 @@
-# agent-deadman-watch — `<50MB` Zero-Dependency AI Agent Dead-Man's Switch
+# agent-deadman-watch — `<30MB` Zero-Dependency AI Agent Dead-Man's Switch
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 [![Python 3.10+ Stdlib Only](https://img.shields.io/badge/Python-3.10%2B%20Zero--Deps-blue.svg)](#quick-start)
-[![Memory: <50MB](https://img.shields.io/badge/RAM-%3C30MB%20SQLite%20WAL-brightgreen.svg)](#why-this-exists)
+[![Memory: <30MB](https://img.shields.io/badge/RAM-%3C30MB%20SQLite%20WAL-brightgreen.svg)](#why-this-exists)
 
 > **A lightweight, zero-dependency Python + SQLite WAL dead-man's switch for cron jobs, n8n workflows, and autonomous AI agents — catches silent crashes, empty `200 OK` payloads, infinite loops, and runaway token spend without spinning up a 16GB observability stack.**
 
 [**中文说明 (README_CN)**](README_CN.md) · [**Quick Start**](#quick-start) · [**Work With Me**](#connect--custom-projects)
+
+![agent-deadman-watch Live Dark Dashboard](assets/preview.png)
 
 ---
 

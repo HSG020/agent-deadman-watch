@@ -1,8 +1,10 @@
-# agent-deadman-watch · `<50MB` 零依赖 AI Agent 静默断联「死人开关」
+# agent-deadman-watch · `<30MB` 零依赖 AI Agent 静默断联「死人开关」
 
 > 纯 Python 标准库 + SQLite WAL，实测常驻内存 `<30MB`，不托管客户主 API Key，专治定时脚本、n8n 工作流和 AI Agent 的「静默假死、200 空返回、死循环空转、费用飙升」。
 
 [**English README**](README.md) · [**联系与定制合作**](#联系我与定制合作)
+
+![agent-deadman-watch 暗黑实时监控台](assets/preview.png)
 
 ## 核心能力（5 项零 LLM 契约检验 + 僵尸超时巡检）
 1. **非 `exit 0` 异常捕获**
